@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do-list | Connexion</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/login.js" defer></script>
+</head>
+<body class="login-page">
+
+    <div class="login-card">
+
+        <div class="logo">✓</div>
+
+        <h1>To-do-<span>list</span></h1>
+        <p class="subtitle">Organisez votre journée simplement.</p>
+
+        <form id="formulaire">
+
+            <label for="username">Nom d'utilisateur</label>
+            <input type="text" id="username"
+                   placeholder="Votre nom d'utilisateur">
+
+            <label for="password">Mot de passe</label>
+            <input type="password" id="password"
+                   placeholder="Votre mot de passe">
+
+            <p id="erreur-password"></p>
+
+            <button type="submit" id="bouton">
+                Se connecter
+            </button>
+
+            <p id="message" aria-live="polite"></p>
+
+        </form>
+
+        <div class="info">
+            Mot de passe de test :
+            <strong>javascript2026</strong>
+        </div>
+
+        <footer>To-do-list — TP3 JavaScript</footer>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,451 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+:root {
+    --blue: #2563eb;
+    --dark-blue: #1d4ed8;
+    --light-blue: #eff6ff;
+    --black: #0f172a;
+    --white: #ffffff;
+    --red: #ef4444;
+    --green: #22c55e;
+    --gray: #64748b;
+    --border: #e2e8f0;
+}
+
+body {
+    min-height: 100vh;
+    color: var(--black);
+    background: #f1f5f9;
+}
+
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background:
+        radial-gradient(circle at top left, #2563eb, transparent 45%),
+        linear-gradient(135deg, #020617, #0f172a, #172554);
+}
+
+.login-card {
+    width: 100%;
+    max-width: 440px;
+    background: var(--white);
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 25px 70px #00000050;
+    animation: apparition 0.6s ease;
+}
+
+.logo {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+    background: linear-gradient(135deg, #2563eb, #60a5fa);
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 20px #2563eb40;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.login-card h1 {
+    text-align: center;
+}
+
+h1 span,
+.brand span {
+    color: #3b82f6;
+}
+
+.subtitle {
+    color: var(--gray);
+    font-size: 14px;
+    margin: 10px 0 28px;
+    line-height: 1.6;
+}
+
+.login-card .subtitle {
+    text-align: center;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+input:not([type="checkbox"]) {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid var(--border);
+    background: #f8fafc;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    color: var(--black);
+    transition: 0.3s;
+}
+
+input:not([type="checkbox"]):focus {
+    border-color: var(--blue);
+    background: white;
+    box-shadow: 0 0 0 4px #2563eb15;
+}
+
+#username,
+#password {
+    margin-bottom: 18px;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 13px 20px;
+    background: var(--blue);
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover {
+    background: var(--dark-blue);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px #2563eb30;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+#bouton {
+    width: 100%;
+    margin-top: 8px;
+    padding: 15px;
+}
+
+#erreur-password {
+    color: var(--red);
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+#message {
+    color: #16a34a;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 12px 0;
+}
+
+#message.erreur {
+    color: var(--red);
+}
+
+.info {
+    margin-top: 20px;
+    padding: 14px;
+    border-radius: 10px;
+    background: var(--light-blue);
+    color: var(--dark-blue);
+    font-size: 12px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    color: var(--gray);
+    font-size: 12px;
+    margin-top: 28px;
+    padding-bottom: 20px;
+}
+
+header {
+    background: var(--black);
+    color: white;
+    padding: 22px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    box-shadow: 0 5px 20px #00000020;
+}
+
+.brand {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+#bienvenue {
+    font-size: 17px;
+    font-weight: 500;
+}
+
+#deconnexion {
+    color: white;
+    background: var(--red);
+    padding: 11px 18px;
+    text-decoration: none;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+#deconnexion:hover {
+    background: #dc2626;
+}
+
+.todo-card {
+    width: 92%;
+    max-width: 780px;
+    margin: 45px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 22px;
+    box-shadow: 0 10px 40px #0f172a12;
+    animation: apparition 0.5s ease;
+}
+
+.tag {
+    color: var(--blue);
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.progress-container {
+    background: var(--light-blue);
+    padding: 20px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#pourcentage {
+    color: #16a34a;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background: #dbeafe;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progression {
+    height: 100%;
+    width: 0;
+    background: linear-gradient(90deg, #16a34a, #4ade80);
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+#form-tache {
+    display: flex;
+    gap: 12px;
+}
+
+#form-tache input {
+    flex: 1;
+    min-width: 0;
+}
+
+#form-tache button {
+    white-space: nowrap;
+}
+
+.filtres {
+    display: flex;
+    gap: 10px;
+    margin: 22px 0;
+    flex-wrap: wrap;
+}
+
+.filtre {
+    background: #f1f5f9;
+    color: var(--gray);
+    border: 1px solid var(--border);
+}
+
+.filtre:hover {
+    background: #dbeafe;
+    color: var(--blue);
+}
+
+.filtre.actif {
+    background: var(--blue);
+    color: white;
+    border-color: var(--blue);
+}
+
+#liste {
+    list-style: none;
+}
+
+#liste li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    margin-bottom: 10px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--blue);
+    border-radius: 12px;
+    transition: 0.25s;
+}
+
+#liste li:hover {
+    background: var(--light-blue);
+    transform: translateX(3px);
+}
+
+#liste li span {
+    flex: 1;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--green);
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+#liste li.terminee {
+    background: #f0fdf4;
+    border-left-color: var(--green);
+}
+
+#liste li.terminee span {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+#liste li.vide {
+    justify-content: center;
+    border-left-color: var(--border);
+    color: var(--gray);
+}
+
+#chargement {
+    color: var(--blue);
+    text-align: center;
+    padding: 20px;
+}
+
+.bottom {
+    border-top: 1px solid var(--border);
+    margin-top: 25px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+#compteur {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--gray);
+}
+
+#supprimer-terminees {
+    color: var(--red);
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    font-size: 12px;
+}
+
+#supprimer-terminees:hover {
+    background: var(--red);
+    color: white;
+}
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .login-card,
+    .todo-card {
+        padding: 25px;
+    }
+
+    .todo-card {
+        margin: 25px auto;
+    }
+
+    #form-tache {
+        flex-direction: column;
+    }
+
+    .filtres {
+        justify-content: center;
+    }
+
+    .filtre {
+        flex: 1;
+        padding: 10px;
+    }
+
+    .bottom {
+        flex-direction: column;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}

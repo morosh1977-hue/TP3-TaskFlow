@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do-list | Mes tâches</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/todo.js" defer></script>
+</head>
+<body class="todo-page">
+
+    <header>
+        <div class="brand">Task<span>Flow</span></div>
+
+        <h2 id="bienvenue"></h2>
+
+        <a href="login.html" id="deconnexion">
+            Déconnexion
+        </a>
+    </header>
+
+    <main class="todo-card">
+
+        <div class="section-title">
+            <p class="tag">MON ESPACE PERSONNEL</p>
+            <h1>Mes tâches</h1>
+            <p class="subtitle">
+                Planifiez, organisez et avancez.
+            </p>
+        </div>
+
+        <div class="progress-container">
+            <div class="progress-info">
+                <span>Progression</span>
+                <strong id="pourcentage">0%</strong>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progression"></div>
+            </div>
+        </div>
+
+        <form id="form-tache">
+            <input type="text" id="nouvelle-tache"
+                   placeholder="Ajouter une nouvelle tâche..."
+                   aria-label="Nouvelle tâche">
+
+            <button type="submit">+ Ajouter</button>
+        </form>
+
+        <p id="message" aria-live="polite"></p>
+
+        <div class="filtres">
+            <button class="filtre actif" data-filtre="toutes">
+                Toutes
+            </button>
+
+            <button class="filtre" data-filtre="afaire">
+                À faire
+            </button>
+
+            <button class="filtre" data-filtre="terminees">
+                Terminées
+            </button>
+        </div>
+
+        <p id="chargement">Chargement des tâches...</p>
+
+        <ul id="liste"></ul>
+
+        <div class="bottom">
+            <p id="compteur"></p>
+
+            <button id="supprimer-terminees">
+                Supprimer les tâches terminées
+            </button>
+        </div>
+
+    </main>
+
+    <footer>To-do-list — TP3 JavaScript</footer>
+
+</body>
+</html>
